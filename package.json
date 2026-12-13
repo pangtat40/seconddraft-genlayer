@@ -1,0 +1,1 @@
+{"dependencies":{"genlayer-js":"^2.2.1"},"description":"SecondDraft - adjudication escrow with a revision round (GenLayer Intelligent Contract)","name":"seconddraft","private":true,"scripts":{"demo":"node scripts/demo.mjs"},"type":"module","version":"1.0.0"}

@@ -1,0 +1,168 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "steps": [
+    {
+      "label": "A create_task",
+      "hash": "0xf681e37998f7278a3f8ca217d366c7d501119681a6df0bad3c1c7cd741f4f508",
+      "success": true
+    },
+    {
+      "label": "A claim_task",
+      "hash": "0x1ff53e89bcd08f810c5fc33c7eda3610166376c8dbad461693edaf26121402ea",
+      "success": true
+    },
+    {
+      "label": "A submit_delivery",
+      "hash": "0x2adeed64652579c60c6597fc5ec3efa58c4632ef1732c27323c91bbbbe726fa0",
+      "success": true
+    },
+    {
+      "label": "A open_dispute",
+      "hash": "0x8ec4c24008d885c8167ed2f149e95780786baef0bee56f6ee3b4dc5c261fae94",
+      "success": true
+    },
+    {
+      "label": "A respond_dispute",
+      "hash": "0x60ceac381498fa72c184de5c9cc349a8f7c0813acac8531a93d1e3eaf7167f91",
+      "success": true
+    },
+    {
+      "label": "A adjudicate",
+      "hash": "0x9f3b497c76fbc6ec1712126312e32a9f22bb8fc854bcaecf5dacbf48a3e628e9",
+      "success": true
+    },
+    {
+      "label": "B create_task",
+      "hash": "0xdcaa921409ec6774399de9be7ae5841b0cca4fea20a563bd67c87912810382f7",
+      "success": true
+    },
+    {
+      "label": "B claim_task",
+      "hash": "0xd3bec1815008f6eec52303b01a8428767413a34d5f51b0d26b8968beaeca6fdb",
+      "success": true
+    },
+    {
+      "label": "B submit_delivery",
+      "hash": "0xa7dc499ed99f30567d044e7e5d2ecfc5adffee4756d4e7d69661faf8fadb9764",
+      "success": true
+    },
+    {
+      "label": "B accept_delivery",
+      "hash": "0x833b73bb9872d7ad1e2cddfdb0643e07ea767fe97690ce33a8a747cef1a396d0",
+      "success": true
+    },
+    {
+      "label": "C create_task",
+      "hash": "0x7e18459f9b0dfd3eba253ff81f067314ddc7504d12bc563512d3a23728b18bcc",
+      "success": true
+    },
+    {
+      "label": "C settle_timeout",
+      "hash": "0xb1f1218b7e496050b432bc433db09c78feee85f85929725f8f686d37ad466f3d",
+      "success": true
+    }
+  ],
+  "client": "0xacf83E29C74147F820C3132e0542B3c34E3a5490",
+  "worker": "0x32E985F241d9041De82b898339bd2551D71234A4",
+  "contract": "0x9eF1c477e52f59E125a20f658FcA0B836D3eA733",
+  "deployTx": "0x2d0d99ea14f3e189da176f2e72e23eeb99ce1364d8251b541f2cb489aa1745a7",
+  "taskA": {
+    "amount": "2000000000000000000",
+    "claim_deadline": 1797193207,
+    "client": "0xacf83E29C74147F820C3132e0542B3c34E3a5490",
+    "created_at": 1797189607,
+    "criteria": "1) The page identifies itself as the Example Domain. 2) Body text says the domain is for use in documentation examples without needing permission. 3) The page warns it is not a service and should not be relied on for testing and monitoring.",
+    "deliverable_url": "https://example.com/",
+    "designated": "0x32E985F241d9041De82b898339bd2551D71234A4",
+    "dispute_reason": "I do not see the required permission wording or the warning.",
+    "dispute_response": "The paragraph says the domain is for use in documentation examples without needing permission, and warns it is not a service and should not be relied on for testing.",
+    "evidence_hash": "aa8c4320fabb468930b605f5f365b1beaf2ac42b081eed50083e26d26cb3c159",
+    "paid_client": "0",
+    "paid_worker": "2000000000000000000",
+    "response_deadline": 1797193312,
+    "review_deadline": 1797193278,
+    "revision_deadline": 0,
+    "round": 1,
+    "settled_at": 1797189790,
+    "spec": "Publish a simple landing page explaining that the domain is for use in documentation examples.",
+    "status": "SETTLED",
+    "summary": "Landing page is live at the URL.",
+    "title": "Example domain landing page",
+    "verdict": "FULL",
+    "verdict_reason": "The deliverable meets all acceptance criteria, including the required wording and warning across multiple languages.",
+    "work_deadline": 1797193240,
+    "worker": "0x32E985F241d9041De82b898339bd2551D71234A4"
+  },
+  "workerBalanceDeltaA": "0",
+  "taskB": {
+    "amount": "1000000000000000000",
+    "claim_deadline": 1797193438,
+    "client": "0xacf83E29C74147F820C3132e0542B3c34E3a5490",
+    "created_at": 1797189838,
+    "criteria": "The page states the domain is for use in documentation examples without needing permission.",
+    "deliverable_url": "https://example.com/",
+    "designated": "0x0000000000000000000000000000000000000000",
+    "dispute_reason": "",
+    "dispute_response": "",
+    "evidence_hash": "",
+    "paid_client": "0",
+    "paid_worker": "1000000000000000000",
+    "response_deadline": 0,
+    "review_deadline": 1797193512,
+    "revision_deadline": 0,
+    "round": 1,
+    "settled_at": 1797189948,
+    "spec": "Publish a page explaining what the Example Domain is for.",
+    "status": "SETTLED",
+    "summary": "Explainer page delivered.",
+    "title": "One-paragraph explainer",
+    "verdict": "",
+    "verdict_reason": "",
+    "work_deadline": 1797193477,
+    "worker": "0x32E985F241d9041De82b898339bd2551D71234A4"
+  },
+  "taskC": {
+    "amount": "1000000000000000000",
+    "claim_deadline": 1797190047,
+    "client": "0xacf83E29C74147F820C3132e0542B3c34E3a5490",
+    "created_at": 1797189987,
+    "criteria": "Any deliverable at all.",
+    "deliverable_url": "",
+    "designated": "0x0000000000000000000000000000000000000000",
+    "dispute_reason": "",
+    "dispute_response": "",
+    "evidence_hash": "",
+    "paid_client": "1000000000000000000",
+    "paid_worker": "0",
+    "response_deadline": 0,
+    "review_deadline": 0,
+    "revision_deadline": 0,
+    "round": 1,
+    "settled_at": 1797190093,
+    "spec": "A task used to prove the unclaimed-timeout refund path.",
+    "status": "REFUNDED",
+    "summary": "",
+    "title": "Nobody will claim this",
+    "verdict": "",
+    "verdict_reason": "",
+    "work_deadline": 0,
+    "worker": "0x0000000000000000000000000000000000000000"
+  },
+  "log": [
+    "0|OPEN|1797189607",
+    "0|CLAIMED|1797189640",
+    "0|DELIVERED|1797189678",
+    "0|DISPUTED|1797189712",
+    "0|RESPONDED|1797189748",
+    "0|VERDICT:FULL|1797189790",
+    "0|SETTLED|1797189790",
+    "1|OPEN|1797189838",
+    "1|CLAIMED|1797189877",
+    "1|DELIVERED|1797189912",
+    "1|SETTLED|1797189948",
+    "2|OPEN|1797189987",
+    "2|REFUNDED|1797190093"
+  ],
+  "escrowBalance": "0"
+}
